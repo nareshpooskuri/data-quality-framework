@@ -1,0 +1,10 @@
+order_id,customer_id,order_date,region,amount
+1,101,2026-01-01,West,120.50
+2,102,2026-01-01,East,75.00
+3,103,2026-01-02,Central,210.25
+4,104,2026-01-03,North,99.99
+
+
+
+
+
